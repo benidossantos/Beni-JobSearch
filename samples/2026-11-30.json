@@ -1,0 +1,8 @@
+{"data":"2026-11-30",
+"observacoes":["Hoje só 2 vagas novas passaram nos filtros (júnior, remoto no Brasil, últimos 7 dias, ainda não enviadas), ambas de empresas grandes. Não apareceu vaga nova de PME; as demais candidatas já tinham sido enviadas, eram híbridas, pleno/sênior, de suporte, exclusivas PcD, anteriores a 23/11 ou estavam encerradas (as vagas de dados júnior do Nerdin não aceitam mais candidaturas).",
+"A data da vaga da Keyrus é aproximada (o Remote Rocketship mostra só tempo relativo). O porte da SoftExpert vem do Remote Rocketship."],
+"vagas":[
+{"titulo":"Engenheiro(a) de Software Júnior (IA e Automação)","empresa":"SoftExpert","porte":"grande (501-1000)","area":"Dados e IA","publicada":"27/11","requisitos":["Lógica em Python ou Node.js","APIs REST e integração de sistemas","Interesse em cloud AWS","SQL e NoSQL","Interesse em IA generativa, RAG e agentes","Git básico"],"aviso":"CLT; a vaga tem a etiqueta PcD, mas o texto não diz que é exclusiva, confirme na página","link":"https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NTQ3NDMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar","fonte":"Remotar"},
+{"titulo":"Front End Developer Jr","empresa":"Keyrus","porte":"grande (1001-5000)","area":"Desenvolvimento","publicada":"28/11","requisitos":["React.js na prática (hooks, props e state)","JavaScript ES6+","HTML5 e CSS3","TypeScript básico","Consumo de APIs REST","Git","Diferenciais: Next.js, Storybook, design systems e acessibilidade"],"aviso":"","link":"https://jobs.keyrus.com.br/jobs/8809140-front-end-developer-jr","fonte":"Remote Rocketship"}
+],
+"internacionais":[]}

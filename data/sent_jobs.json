@@ -1871,5 +1871,38 @@
   ],
   "link": "https://jobs.quickin.io/evtit/jobs/6b082ce60103320013dc0beb?utm_source=remotar",
   "enviada_em": "2026-11-27"
+ },
+ {
+  "empresa": "SoftExpert",
+  "titulo": "Engenheiro(a) de Software Júnior (IA e Automação)",
+  "area": "Dados e IA",
+  "porte": "grande (501-1000)",
+  "requisitos": [
+   "Lógica em Python ou Node.js",
+   "APIs REST e integração de sistemas",
+   "Interesse em cloud AWS",
+   "SQL e NoSQL",
+   "Interesse em IA generativa, RAG e agentes",
+   "Git básico"
+  ],
+  "link": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NTQ3NDMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+  "enviada_em": "2026-11-30"
+ },
+ {
+  "empresa": "Keyrus",
+  "titulo": "Front End Developer Jr",
+  "area": "Desenvolvimento",
+  "porte": "grande (1001-5000)",
+  "requisitos": [
+   "React.js na prática (hooks, props e state)",
+   "JavaScript ES6+",
+   "HTML5 e CSS3",
+   "TypeScript básico",
+   "Consumo de APIs REST",
+   "Git",
+   "Diferenciais: Next.js, Storybook, design systems e acessibilidade"
+  ],
+  "link": "https://jobs.keyrus.com.br/jobs/8809140-front-end-developer-jr",
+  "enviada_em": "2026-11-30"
  }
 ]
