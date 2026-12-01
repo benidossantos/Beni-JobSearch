@@ -1904,5 +1904,52 @@
   ],
   "link": "https://jobs.keyrus.com.br/jobs/8809140-front-end-developer-jr",
   "enviada_em": "2026-11-30"
+ },
+ {
+  "empresa": "Newze",
+  "titulo": "Desenvolvedor de Software Júnior",
+  "area": "Desenvolvimento",
+  "porte": "pme (porte não informado)",
+  "requisitos": [
+   "Lógica de programação",
+   "JavaScript ou TypeScript",
+   "Noções de front-end e back-end",
+   "APIs REST",
+   "SQL básico",
+   "Git"
+  ],
+  "link": "https://tally.so/r/7XKNP9",
+  "enviada_em": "2026-12-01"
+ },
+ {
+  "empresa": "Hitss Brasil",
+  "titulo": "Desenvolvedor Front-end (Angular)",
+  "area": "Desenvolvimento",
+  "porte": "grande (5001-10000)",
+  "requisitos": [
+   "Graduação em TI ou área relacionada",
+   "Experiência com Angular (incluindo Signals)",
+   "TypeScript, JavaScript, HTML5 e CSS3",
+   "Consumo de APIs REST e Git",
+   "RxJS e gerenciamento de estado",
+   "Testes unitários"
+  ],
+  "link": "https://globalhitss.gupy.io/jobs/12956384",
+  "enviada_em": "2026-12-01"
+ },
+ {
+  "empresa": "Aliare",
+  "titulo": "Desenvolvedor Delphi",
+  "area": "Desenvolvimento",
+  "porte": "grande (501-1000)",
+  "requisitos": [
+   "Graduação em TI (SI, Ciência da Computação ou Eng. de Software)",
+   "Delphi e lógica de programação",
+   "SQL, T-SQL e PL/SQL",
+   "SQL Server, Oracle e Firebird",
+   "Design patterns e ciclo de vida de software"
+  ],
+  "link": "https://aliare.gupy.io/jobs/12948947",
+  "enviada_em": "2026-12-01"
  }
 ]
