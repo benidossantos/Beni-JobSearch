@@ -1,0 +1,8 @@
+{"data":"2026-12-02",
+"observacoes":["Hoje só 2 vagas novas passaram nos filtros (júnior, remoto no Brasil, últimos 7 dias, ainda não enviadas): 1 de PME e 1 de empresa grande. As demais candidatas já tinham sido enviadas, eram híbridas ou presenciais, pleno/sênior, de suporte, segurança ou infraestrutura, pediam mais de 2 anos de experiência ou estavam encerradas.",
+"Nenhum dos dois anúncios informa o porte da empresa. A NAVA ficou como PME; a NTT DATA ficou como grande por ser uma multinacional conhecida (inferência, não consta no anúncio)."],
+"vagas":[
+{"titulo":"Desenvolvedor PHP/Laravel I","empresa":"NAVA","porte":"pme (porte não informado)","area":"Desenvolvimento","publicada":"01/12","requisitos":["PHP 8+ com orientação a objetos","Laravel básico (rotas, controllers, models, Eloquent)","SQL básico, de preferência PostgreSQL","HTML, CSS e JavaScript básicos","Git e GitHub","HTTP, JSON e REST"],"aviso":"Benefícios citam vale-transporte conforme modelo de trabalho; confirme que é 100% remoto","link":"https://nava.inhire.app/vagas/78554a6a-64d7-46d4-87ea-504ba8ce34b7/309137-desenvolvedor-phplaravel-i","fonte":"Remotar"},
+{"titulo":"Desenvolvedor Java/Kotlin Júnior","empresa":"NTT DATA","porte":"grande (multinacional)","area":"Desenvolvimento","publicada":"01/12","requisitos":["1 ano ou mais de experiência","Java (de preferência 8+)","Spring Boot básico","APIs REST","PostgreSQL, Oracle ou SQL Server","Git","Graduação em TI ou engenharia (em andamento ou concluída)"],"aviso":"CLT, sem restrição de localidade; anúncio publicado pela GeekHunter","link":"https://www.geekhunter.com/pt/ntt-data/jobs/desenvolvedor-java-kotlin-junior-1?utm_source=remotar","fonte":"Remotar"}
+],
+"internacionais":[]}

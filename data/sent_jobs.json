@@ -1951,5 +1951,38 @@
   ],
   "link": "https://aliare.gupy.io/jobs/12948947",
   "enviada_em": "2026-12-01"
+ },
+ {
+  "empresa": "NAVA",
+  "titulo": "Desenvolvedor PHP/Laravel I",
+  "area": "Desenvolvimento",
+  "porte": "pme (porte não informado)",
+  "requisitos": [
+   "PHP 8+ com orientação a objetos",
+   "Laravel básico (rotas, controllers, models, Eloquent)",
+   "SQL básico, de preferência PostgreSQL",
+   "HTML, CSS e JavaScript básicos",
+   "Git e GitHub",
+   "HTTP, JSON e REST"
+  ],
+  "link": "https://nava.inhire.app/vagas/78554a6a-64d7-46d4-87ea-504ba8ce34b7/309137-desenvolvedor-phplaravel-i",
+  "enviada_em": "2026-12-02"
+ },
+ {
+  "empresa": "NTT DATA",
+  "titulo": "Desenvolvedor Java/Kotlin Júnior",
+  "area": "Desenvolvimento",
+  "porte": "grande (multinacional)",
+  "requisitos": [
+   "1 ano ou mais de experiência",
+   "Java (de preferência 8+)",
+   "Spring Boot básico",
+   "APIs REST",
+   "PostgreSQL, Oracle ou SQL Server",
+   "Git",
+   "Graduação em TI ou engenharia (em andamento ou concluída)"
+  ],
+  "link": "https://www.geekhunter.com/pt/ntt-data/jobs/desenvolvedor-java-kotlin-junior-1?utm_source=remotar",
+  "enviada_em": "2026-12-02"
  }
 ]
