@@ -1984,5 +1984,52 @@
   ],
   "link": "https://www.geekhunter.com/pt/ntt-data/jobs/desenvolvedor-java-kotlin-junior-1?utm_source=remotar",
   "enviada_em": "2026-12-02"
+ },
+ {
+  "empresa": "Jump",
+  "titulo": "Desenvolvedor Backend (Júnior)",
+  "area": "Desenvolvimento",
+  "porte": "pme (porte não informado)",
+  "requisitos": [
+   "Node.js, JavaScript e TypeScript na prática",
+   "APIs REST",
+   "Git",
+   "Testes automatizados e debugging básicos",
+   "Diferenciais: Jest e Azure (Functions, API Management, Pipelines)"
+  ],
+  "link": "https://jump.inhire.app/vagas/20afeca3-18bb-4069-b597-f01d045dc3c2/desenvolvedora-backend",
+  "enviada_em": "2026-12-03"
+ },
+ {
+  "empresa": "WEX",
+  "titulo": "Junior Software Engineer, C#",
+  "area": "Desenvolvimento",
+  "porte": "internacional",
+  "requisitos": [
+   "Graduação em Computação/Eng. de Software ou experiência equivalente",
+   "C#",
+   "Criar e consumir APIs REST",
+   "Testes automatizados",
+   "OOP/SOLID, versionamento e CI/CD",
+   "Inglês"
+  ],
+  "link": "https://wexinc.wd5.myworkdayjobs.com/wexinc/job/brazil-sao-paulo---remote/jr-software-engineer--c--_r23364",
+  "enviada_em": "2026-12-03"
+ },
+ {
+  "empresa": "Sigma Software Group",
+  "titulo": "Junior Data Engineer",
+  "area": "Dados e IA",
+  "porte": "internacional",
+  "requisitos": [
+   "Python",
+   "SQL",
+   "Noções de ETL/ELT",
+   "Familiaridade com Databricks/Spark e Snowflake",
+   "Git",
+   "Inglês intermediário ou superior"
+  ],
+  "link": "https://jobs.smartrecruiters.com/SigmaSoftware2/744000164575110-junior-data-engineer?utm_source=remotar",
+  "enviada_em": "2026-12-03"
  }
 ]
