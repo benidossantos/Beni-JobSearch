@@ -45,25 +45,24 @@ Um exemplo está em [`samples/relatorio-semanal-exemplo.txt`](samples/relatorio-
 ### Requisitos mais pedidos até agora
 
 <!-- REQUISITOS:INICIO (atualizado automaticamente toda sexta-feira) -->
-Base: 127 vagas enviadas de 13/10 a 27/11/2026 (inclui as 15 do e-mail de teste).
+Base: 139 vagas enviadas de 13/10 a 04/12/2026 (inclui as 15 do e-mail de teste).
 
 | # | Requisito | Vagas | % |
 | --- | --- | --- | --- |
-| 1 | APIs REST | 58 | 46% |
-| 2 | SQL | 57 | 45% |
-| 3 | Git | 53 | 42% |
-| 4 | Python | 35 | 28% |
-| 5 | Testes | 35 | 28% |
-| 6 | JavaScript | 32 | 25% |
-| 7 | Java | 29 | 23% |
-| 8 | Graduação (em andamento) | 29 | 23% |
-| 9 | TypeScript | 27 | 21% |
-| 10 | Inglês | 27 | 21% |
+| 1 | APIs REST | 66 | 47% |
+| 2 | SQL | 65 | 47% |
+| 3 | Git | 62 | 45% |
+| 4 | Testes | 39 | 28% |
+| 5 | Python | 38 | 27% |
+| 6 | JavaScript | 37 | 27% |
+| 7 | Graduação (em andamento) | 34 | 24% |
+| 8 | TypeScript | 31 | 22% |
+| 9 | Java | 30 | 22% |
+| 10 | Inglês | 29 | 21% |
 
 **O que priorizar:** APIs REST, SQL e Git continuam como a base pedida em quase metade das vagas.
-Python e testes automatizados dividem o 4º lugar, seguidos de JavaScript, Java e TypeScript. Nesta semana
-C# / .NET e cloud (AWS/Azure) ganharam força, o que vale um projeto simples com API publicada na nuvem, e
-muitas vagas aceitam graduação em andamento.
+Testes automatizados, Python e JavaScript vêm logo atrás, seguidos de TypeScript e Java. Muitas vagas
+aceitam graduação em andamento, e inglês aparece em 1 de cada 5, sobretudo nas internacionais.
 <!-- REQUISITOS:FIM -->
 
 ## Arquivos

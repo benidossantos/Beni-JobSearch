@@ -1,0 +1,8 @@
+{"data":"2026-12-04",
+"observacoes":["Hoje só 2 vagas novas passaram nos filtros (júnior, remoto no Brasil, últimos 7 dias, ainda não enviadas): 1 de PME e 1 de empresa grande. As demais candidatas já tinham sido enviadas, eram híbridas ou presenciais, pleno/sênior, de suporte, segurança ou infraestrutura, exclusivas PcD, pediam mais de 2 anos de experiência ou não eram de desenvolvimento ou dados.",
+"O porte da vhsys não aparece no anúncio, por isso ela ficou como PME."],
+"vagas":[
+{"titulo":"Analista de qualidade | Júnior","empresa":"vhsys","porte":"pme (porte não informado)","area":"Desenvolvimento (QA)","publicada":"30/11","requisitos":["Graduação ou curso técnico em Eng. de Software, SI ou área relacionada","Metodologias de QA, BDD e TDD","Automação com Cypress, Playwright ou Appium","Git","SQL na prática","OOP, bancos de dados e design patterns","Scrum/Kanban e uso de ferramentas de IA"],"aviso":"Vaga de QA e automação de testes","link":"https://vhsys.inhire.app/vagas/e5c75478-895a-4190-908e-32df3b0237f2/analista-de-qualidade-or-junior","fonte":"Remotar"},
+{"titulo":"Cientista de Dados Júnior, Pleno e Sênior","empresa":"Accenture Brasil","porte":"grande (multinacional)","area":"Dados e IA","publicada":"30/11","requisitos":["Python para análise (Pandas, Scikit-learn)","SQL","Noções de machine learning e estatística aplicada","ETL/ELT básico","Interesse em NLP, deep learning e cloud","Diferenciais: IA generativa/LLMs e MLOps"],"aviso":"Anúncio com trilhas júnior, pleno e sênior (requisitos acima são os do júnior); inglês nas etiquetas","link":"https://www.accenture.com/br-pt/careers/jobdetails?id=R00316703_pt-br&src=LINKEDINJP&utm_source=remotar","fonte":"Remotar"}
+],
+"internacionais":[]}

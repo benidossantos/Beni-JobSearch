@@ -1,0 +1,36 @@
+BENI JOBSEARCH - REQUISITOS MAIS PEDIDOS DA SEMANA
+Período: 30/11 a 04/12/2026 · 12 vagas analisadas
+
+TOP 10 GERAL
+ 1. Git                                       9 vagas (75%)
+ 2. APIs REST                                 8 vagas (67%)
+ 3. SQL                                       8 vagas (67%)
+ 4. JavaScript                                5 vagas (42%)
+ 5. Graduação (em andamento)                  5 vagas (42%)
+ 6. TypeScript                                4 vagas (33%)
+ 7. Testes                                    4 vagas (33%)
+ 8. Python                                    3 vagas (25%)
+ 9. Lógica de programação                     3 vagas (25%)
+10. HTML e CSS                                3 vagas (25%)
+
+DADOS E IA
+  - Python (3)
+  - SQL (3)
+  - Git (2)
+  - APIs REST (1)
+  - Cloud (AWS/Azure/GCP) (1)
+
+DESENVOLVIMENTO
+  - APIs REST (7)
+  - Git (7)
+  - JavaScript (5)
+  - SQL (5)
+  - Graduação (em andamento) (5)
+
+O QUE PRIORIZAR NOS ESTUDOS
+  1. Git apareceu em 3 de cada 4 vagas da semana: mantenha seus projetos no GitHub com commits pequenos, mensagens claras e branches.
+  2. APIs REST e SQL vieram juntos em 2 de cada 3 vagas: monte um back-end simples com banco PostgreSQL e endpoints documentados com Swagger.
+  3. JavaScript e TypeScript lideraram as linguagens: domine o básico de TypeScript em cima do JavaScript (Node.js ou React).
+  4. Testes apareceram em 1 de cada 3 vagas, inclusive em QA: escreva testes unitários e conheça Cypress ou Playwright.
+  5. Python segue forte nas vagas de dados: pratique Pandas e um pouco de Scikit-learn.
+  6. Muitas vagas aceitam graduação em andamento: destaque o curso no currículo e mostre lógica de programação em projetos próprios.

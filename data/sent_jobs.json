@@ -2031,5 +2031,38 @@
   ],
   "link": "https://jobs.smartrecruiters.com/SigmaSoftware2/744000164575110-junior-data-engineer?utm_source=remotar",
   "enviada_em": "2026-12-03"
+ },
+ {
+  "empresa": "vhsys",
+  "titulo": "Analista de qualidade | Júnior",
+  "area": "Desenvolvimento (QA)",
+  "porte": "pme (porte não informado)",
+  "requisitos": [
+   "Graduação ou curso técnico em Eng. de Software, SI ou área relacionada",
+   "Metodologias de QA, BDD e TDD",
+   "Automação com Cypress, Playwright ou Appium",
+   "Git",
+   "SQL na prática",
+   "OOP, bancos de dados e design patterns",
+   "Scrum/Kanban e uso de ferramentas de IA"
+  ],
+  "link": "https://vhsys.inhire.app/vagas/e5c75478-895a-4190-908e-32df3b0237f2/analista-de-qualidade-or-junior",
+  "enviada_em": "2026-12-04"
+ },
+ {
+  "empresa": "Accenture Brasil",
+  "titulo": "Cientista de Dados Júnior, Pleno e Sênior",
+  "area": "Dados e IA",
+  "porte": "grande (multinacional)",
+  "requisitos": [
+   "Python para análise (Pandas, Scikit-learn)",
+   "SQL",
+   "Noções de machine learning e estatística aplicada",
+   "ETL/ELT básico",
+   "Interesse em NLP, deep learning e cloud",
+   "Diferenciais: IA generativa/LLMs e MLOps"
+  ],
+  "link": "https://www.accenture.com/br-pt/careers/jobdetails?id=R00316703_pt-br&src=LINKEDINJP&utm_source=remotar",
+  "enviada_em": "2026-12-04"
  }
 ]
