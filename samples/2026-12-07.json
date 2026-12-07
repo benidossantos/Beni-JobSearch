@@ -1,0 +1,8 @@
+{"data":"2026-12-07",
+"observacoes":["Hoje só 2 vagas novas passaram nos filtros (júnior, remoto no Brasil, últimos 7 dias, ainda não enviadas), ambas de PMEs. Não apareceu vaga nova de empresa grande; as demais candidatas já tinham sido enviadas, eram híbridas, pleno/sênior, de suporte ou segurança, pediam mais de 2 anos de experiência ou não eram de desenvolvimento ou dados.",
+"A data da vaga da Beyond é aproximada (o Remote Rocketship mostra só tempo relativo). O porte da Zallpy não aparece no anúncio, por isso ela ficou como PME."],
+"vagas":[
+{"titulo":"Desenvolvedor(a) Back-end .NET Júnior (Remoto) - Temporária","empresa":"Beyond Soluções","porte":"pme (51-200)","area":"Desenvolvimento","publicada":"05/12","requisitos":["C# e .NET (Core ou 6+)","APIs REST com ASP.NET Core","OOP, async/await e tratamento de exceções","SQL básico (JOIN, INSERT, UPDATE)","Git básico","Inglês para leitura técnica","Até 2 anos de experiência, estágio ou projetos próprios com APIs"],"aviso":"Contrato temporário","link":"https://jobs.quickin.io/imaginebeyond/jobs/6b12cc0f965c060014b39f12","fonte":"Remote Rocketship"},
+{"titulo":"Pessoa Engenheira de BI JR","empresa":"Zallpy Digital","porte":"pme (porte não informado)","area":"Dados e IA","publicada":"04/12","requisitos":["Ferramentas de BI e construção de dashboards","SQL para consultas e manipulação de dados","Modelagem de dados básica","Versionamento de código","Diferenciais: análise de dados, KPIs e visualização"],"aviso":"Etiquetas citam PJ e CLT; confirme o regime na página","link":"https://zallpy.inhire.app/vagas/53836977-76bb-4de1-9bf8-785a66c512bf/pessoa-engenheira-de-bi-jr","fonte":"Remotar"}
+],
+"internacionais":[]}

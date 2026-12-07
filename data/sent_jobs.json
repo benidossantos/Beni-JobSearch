@@ -2064,5 +2064,37 @@
   ],
   "link": "https://www.accenture.com/br-pt/careers/jobdetails?id=R00316703_pt-br&src=LINKEDINJP&utm_source=remotar",
   "enviada_em": "2026-12-04"
+ },
+ {
+  "empresa": "Beyond Soluções",
+  "titulo": "Desenvolvedor(a) Back-end .NET Júnior (Remoto) - Temporária",
+  "area": "Desenvolvimento",
+  "porte": "pme (51-200)",
+  "requisitos": [
+   "C# e .NET (Core ou 6+)",
+   "APIs REST com ASP.NET Core",
+   "OOP, async/await e tratamento de exceções",
+   "SQL básico (JOIN, INSERT, UPDATE)",
+   "Git básico",
+   "Inglês para leitura técnica",
+   "Até 2 anos de experiência, estágio ou projetos próprios com APIs"
+  ],
+  "link": "https://jobs.quickin.io/imaginebeyond/jobs/6b12cc0f965c060014b39f12",
+  "enviada_em": "2026-12-07"
+ },
+ {
+  "empresa": "Zallpy Digital",
+  "titulo": "Pessoa Engenheira de BI JR",
+  "area": "Dados e IA",
+  "porte": "pme (porte não informado)",
+  "requisitos": [
+   "Ferramentas de BI e construção de dashboards",
+   "SQL para consultas e manipulação de dados",
+   "Modelagem de dados básica",
+   "Versionamento de código",
+   "Diferenciais: análise de dados, KPIs e visualização"
+  ],
+  "link": "https://zallpy.inhire.app/vagas/53836977-76bb-4de1-9bf8-785a66c512bf/pessoa-engenheira-de-bi-jr",
+  "enviada_em": "2026-12-07"
  }
 ]
