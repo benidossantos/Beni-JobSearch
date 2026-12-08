@@ -2096,5 +2096,37 @@
   ],
   "link": "https://zallpy.inhire.app/vagas/53836977-76bb-4de1-9bf8-785a66c512bf/pessoa-engenheira-de-bi-jr",
   "enviada_em": "2026-12-07"
+ },
+ {
+  "empresa": "GEX Corporation",
+  "titulo": "Analista de Desenvolvimento Jr & Analista de Implementação AOV",
+  "area": "Desenvolvimento",
+  "porte": "pme (porte não informado)",
+  "requisitos": [
+   "HTML básico (ou facilidade para aprender)",
+   "Plataformas de funil, checkout e edição de páginas",
+   "ClickUp ou Notion",
+   "Organização de tarefas e documentação de processos",
+   "Diferenciais: testes A/B, métricas de performance e versionamento de código"
+  ],
+  "link": "https://jobs.recrutei.com.br/gex-corporation/vacancy/168722-analista-de-desenvolvimento-jr-analista-de-implementacao-aov?utm_source=remotar",
+  "enviada_em": "2026-12-08"
+ },
+ {
+  "empresa": "Experian",
+  "titulo": "Engenheiro(a) Fullstack Java & Angular Júnior",
+  "area": "Desenvolvimento",
+  "porte": "grande (10.000+)",
+  "requisitos": [
+   "Graduação em Computação ou área relacionada (em andamento ou concluída)",
+   "Java 17+ com OOP e Spring Boot básico",
+   "Angular, TypeScript, HTML e CSS básicos",
+   "APIs REST, HTTP e JSON",
+   "Git (branches, pull requests, conflitos)",
+   "SQL básico e testes unitários (JUnit, Mockito, Jasmine)",
+   "Inglês para leitura técnica"
+  ],
+  "link": "https://jobs.smartrecruiters.com/experian/744000164755529-engenheiro-a-fullstack-java-angular-junior-",
+  "enviada_em": "2026-12-08"
  }
 ]
