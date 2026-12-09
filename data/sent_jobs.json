@@ -2128,5 +2128,34 @@
   ],
   "link": "https://jobs.smartrecruiters.com/experian/744000164755529-engenheiro-a-fullstack-java-angular-junior-",
   "enviada_em": "2026-12-08"
+ },
+ {
+  "empresa": "Skydropx",
+  "titulo": "Programador Júnior",
+  "area": "Desenvolvimento",
+  "porte": "pme (201-500)",
+  "requisitos": [
+   "Curso técnico ou graduação em tecnologia (em andamento ou concluída)",
+   "C# básico",
+   "MySQL básico",
+   "Lógica de programação",
+   "Excel intermediário e análise de dados"
+  ],
+  "link": "https://jobs.ashbyhq.com/skydropx/de2f5a76-6d11-4be4-90da-93fc860c0126",
+  "enviada_em": "2026-12-09"
+ },
+ {
+  "empresa": "Mendelics",
+  "titulo": "Desenvolvedor (a)",
+  "area": "Desenvolvimento",
+  "porte": "pme (201-500)",
+  "requisitos": [
+   "APIs back-end em Python",
+   "Cloud, de preferência Google Cloud",
+   "CI/CD e testes automatizados",
+   "Diferenciais: Angular e Material Design"
+  ],
+  "link": "https://mendelics.gupy.io/jobs/13007246",
+  "enviada_em": "2026-12-09"
  }
 ]

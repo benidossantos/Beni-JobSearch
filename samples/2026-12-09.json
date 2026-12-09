@@ -1,0 +1,8 @@
+{"data":"2026-12-09",
+"observacoes":["Hoje só 2 vagas novas passaram nos filtros (júnior, remoto no Brasil, últimos 7 dias, ainda não enviadas), ambas de PMEs. Não apareceu vaga nova de empresa grande; as demais candidatas já tinham sido enviadas, eram híbridas, pleno/sênior, de suporte ou segurança, pediam mais de 2 anos de experiência ou não eram de desenvolvimento ou dados.",
+"As datas são aproximadas (o Remote Rocketship mostra só tempo relativo; ambas apareceram nas últimas 24 horas)."],
+"vagas":[
+{"titulo":"Programador Júnior","empresa":"Skydropx","porte":"pme (201-500)","area":"Desenvolvimento","publicada":"09/12","requisitos":["Curso técnico ou graduação em tecnologia (em andamento ou concluída)","C# básico","MySQL básico","Lógica de programação","Excel intermediário e análise de dados"],"aviso":"Empresa com foco na América Latina; vaga marcada como Brasil – 100% remoto","link":"https://jobs.ashbyhq.com/skydropx/de2f5a76-6d11-4be4-90da-93fc860c0126","fonte":"Remote Rocketship"},
+{"titulo":"Desenvolvedor (a)","empresa":"Mendelics","porte":"pme (201-500)","area":"Desenvolvimento","publicada":"09/12","requisitos":["APIs back-end em Python","Cloud, de preferência Google Cloud","CI/CD e testes automatizados","Diferenciais: Angular e Material Design"],"aviso":"Vaga júnior/pleno; CLT, 100% home office","link":"https://mendelics.gupy.io/jobs/13007246","fonte":"Remote Rocketship"}
+],
+"internacionais":[]}
