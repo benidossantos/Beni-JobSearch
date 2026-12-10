@@ -1,0 +1,7 @@
+{"data":"2026-12-10",
+"observacoes":["Hoje só 1 vaga nova passou nos filtros (júnior, remoto no Brasil, últimos 7 dias, ainda não enviada), de empresa grande. Não apareceu vaga nova de PME; as demais candidatas já tinham sido enviadas, eram híbridas, pleno/sênior, de suporte ou segurança, exclusivas PcD (Stone) ou não eram de desenvolvimento ou dados. A vaga de Back-end Java Jr (TAG) da Estapar reapareceu com data de 08/12, mas é a mesma enviada em outubro, então ficou de fora.",
+"Nenhuma vaga internacional nova aberta ao Brasil nesta quinta: as novas do Remote Rocketship aceitam só Colômbia, Uruguai, Argentina ou Chile."],
+"vagas":[
+{"titulo":"Dev Front-end Angular JR","empresa":"MJV Technology & Innovation","porte":"grande (800+)","area":"Desenvolvimento","publicada":"09/12","requisitos":["Angular 14+ na prática","TypeScript, HTML5 e CSS3","Consumo e integração de APIs REST","Noções de arquitetura front-end e micro front-ends","Diferenciais: testes unitários, Git, acessibilidade e performance web"],"aviso":"","link":"https://mjv.inhire.app/vagas/00c692a6-fb9a-4493-a3d5-9470a36cbe99/dev-front-end-angular-jr","fonte":"Remotar"}
+],
+"internacionais":[]}
