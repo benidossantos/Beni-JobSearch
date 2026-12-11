@@ -45,24 +45,24 @@ Um exemplo está em [`samples/relatorio-semanal-exemplo.txt`](samples/relatorio-
 ### Requisitos mais pedidos até agora
 
 <!-- REQUISITOS:INICIO (atualizado automaticamente toda sexta-feira) -->
-Base: 139 vagas enviadas de 13/10 a 04/12/2026 (inclui as 15 do e-mail de teste).
+Base: 148 vagas enviadas de 13/10 a 11/12/2026 (inclui as 15 do e-mail de teste).
 
 | # | Requisito | Vagas | % |
 | --- | --- | --- | --- |
-| 1 | APIs REST | 66 | 47% |
-| 2 | SQL | 65 | 47% |
-| 3 | Git | 62 | 45% |
-| 4 | Testes | 39 | 28% |
-| 5 | Python | 38 | 27% |
-| 6 | JavaScript | 37 | 27% |
-| 7 | Graduação (em andamento) | 34 | 24% |
-| 8 | TypeScript | 31 | 22% |
-| 9 | Java | 30 | 22% |
-| 10 | Inglês | 29 | 21% |
+| 1 | APIs REST | 70 | 47% |
+| 2 | SQL | 70 | 47% |
+| 3 | Git | 66 | 45% |
+| 4 | Testes | 44 | 30% |
+| 5 | Python | 40 | 27% |
+| 6 | JavaScript | 37 | 25% |
+| 7 | Graduação (em andamento) | 36 | 24% |
+| 8 | TypeScript | 33 | 22% |
+| 9 | Inglês | 33 | 22% |
+| 10 | Java | 31 | 21% |
 
 **O que priorizar:** APIs REST, SQL e Git continuam como a base pedida em quase metade das vagas.
-Testes automatizados, Python e JavaScript vêm logo atrás, seguidos de TypeScript e Java. Muitas vagas
-aceitam graduação em andamento, e inglês aparece em 1 de cada 5, sobretudo nas internacionais.
+Testes automatizados já aparecem em quase 1 de cada 3, seguidos de Python e JavaScript. Inglês subiu e
+empatou com TypeScript, e muitas vagas aceitam graduação em andamento.
 <!-- REQUISITOS:FIM -->
 
 ## Arquivos

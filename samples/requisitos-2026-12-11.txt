@@ -1,0 +1,35 @@
+BENI JOBSEARCH - REQUISITOS MAIS PEDIDOS DA SEMANA
+Período: 07/12 a 11/12/2026 · 9 vagas analisadas
+
+TOP 10 GERAL
+ 1. SQL                                       5 vagas (56%)
+ 2. Testes                                    5 vagas (56%)
+ 3. APIs REST                                 4 vagas (44%)
+ 4. Inglês                                    4 vagas (44%)
+ 5. Git                                       4 vagas (44%)
+ 6. C# / .NET                                 3 vagas (33%)
+ 7. POO / SOLID                               3 vagas (33%)
+ 8. HTML e CSS                                3 vagas (33%)
+ 9. Angular                                   3 vagas (33%)
+10. Manipulação de dados                      2 vagas (22%)
+
+DADOS E IA
+  - Versionamento de código (1)
+  - Ferramentas de BI e construção de dashboards (1)
+  - Manipulação de dados (1)
+  - SQL (1)
+
+DESENVOLVIMENTO
+  - Testes (5)
+  - APIs REST (4)
+  - Inglês (4)
+  - Git (4)
+  - SQL (4)
+
+O QUE PRIORIZAR NOS ESTUDOS
+  1. SQL e testes automatizados apareceram em mais da metade das vagas da semana: pratique consultas com JOIN e escreva testes unitários nos seus projetos.
+  2. APIs REST e Git seguem como base: tenha no GitHub uma API simples, documentada e com histórico de commits organizado.
+  3. Inglês foi pedido em quase metade das vagas, inclusive para leitura técnica: treine leitura de documentação em inglês todos os dias.
+  4. C# / .NET e Angular voltaram a aparecer em 1 de cada 3 vagas: vale conhecer o básico de pelo menos um deles.
+  5. POO e SOLID foram citados com frequência: revise os princípios e aplique em um projeto pequeno.
+  6. HTML e CSS continuam pedidos nas vagas de front-end: um portfólio web simples ajuda a mostrar isso.

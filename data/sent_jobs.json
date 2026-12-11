@@ -2172,5 +2172,35 @@
   ],
   "link": "https://mjv.inhire.app/vagas/00c692a6-fb9a-4493-a3d5-9470a36cbe99/dev-front-end-angular-jr",
   "enviada_em": "2026-12-10"
+ },
+ {
+  "empresa": "dtLabs",
+  "titulo": "Desenvolvedor Backend Python Júnior – APIs e Sistemas Embarcados",
+  "area": "Desenvolvimento",
+  "porte": "pme (porte não informado)",
+  "requisitos": [
+   "Familiaridade com alguma linguagem de programação",
+   "Linux e linha de comando",
+   "Inglês técnico (leitura e escrita)",
+   "Diferenciais: Python e inglês avançado para conversação"
+  ],
+  "link": "https://dtlabs.inhire.app/vagas/3672b807-c4f8-49dd-99df-08fd4e667091/desenvolvedora-backend-python-junior-apis-e-sistemas-embarcados",
+  "enviada_em": "2026-12-11"
+ },
+ {
+  "empresa": "Truelogic Software",
+  "titulo": "Engenheiro(a) de Back-End Júnior – Soluções de Gestão (LATAM)",
+  "area": "Desenvolvimento",
+  "porte": "grande (501-1000)",
+  "requisitos": [
+   "1 a 2 anos de experiência com desenvolvimento",
+   "C# e .NET (ASP.NET MVC/Core), OOP e SOLID",
+   "SQL básico e SQL Server",
+   "Git e CI/CD no Azure DevOps",
+   "Serviços Azure e testes automatizados",
+   "Inglês obrigatório"
+  ],
+  "link": "https://jobs.ashbyhq.com/truelogic/06d0e38f-ae47-4e98-a821-69cd591c2719",
+  "enviada_em": "2026-12-11"
  }
 ]
